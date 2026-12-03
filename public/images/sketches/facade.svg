@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none" stroke="#000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Building elevation under construction: facade, scaffolding, ladder, dimension lines. Used as a CSS mask. -->
+  <defs>
+    <filter id="wobble"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="9"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter>
+  </defs>
+  <g filter="url(#wobble)">
+    <!-- ground -->
+    <path d="M20 740 H1180"/>
+    <path opacity=".4" d="M40 748 l-14 14 M80 748 l-14 14 M120 748 l-14 14 M160 748 l-14 14 M1040 748 l-14 14 M1080 748 l-14 14 M1120 748 l-14 14"/>
+
+    <!-- building mass with cantilevered roof -->
+    <path d="M220 740 V180 H900 V740"/>
+    <path d="M160 180 H960 V160 H160 Z"/>
+    <path d="M220 360 H900 M220 550 H900"/>
+    <path opacity=".5" d="M220 368 H900 M220 558 H900"/>
+
+    <!-- openings -->
+    <path d="M260 220 h160 v110 h-160 z M460 220 h160 v110 h-160 z M660 220 h200 v110 h-200 z"/>
+    <path d="M340 220 v110 M540 220 v110 M760 220 v110"/>
+    <path d="M260 400 h360 v120 h-360 z M380 400 v120 M500 400 v120"/>
+    <path d="M660 400 h200 v120 h-200 z"/>
+    <path d="M260 590 h120 v150 M400 590 h220 v100 h-220 z M660 590 h200 v150"/>
+    <path opacity=".4" d="M270 230 l60 -0 M270 240 l40 0 M670 410 l120 0 M670 420 l80 0"/>
+
+    <!-- scaffolding on the right -->
+    <path d="M920 740 V120 M1000 740 V120 M1080 740 V120"/>
+    <path d="M910 640 H1090 M910 540 H1090 M910 440 H1090 M910 340 H1090 M910 240 H1090 M910 140 H1090"/>
+    <path opacity=".6" d="M920 740 L1000 640 M1000 640 L1080 540 M920 540 L1000 440 M1000 440 L1080 340 M920 340 L1000 240 M1000 240 L1080 140"/>
+    <path opacity=".6" d="M920 640 L1000 540 M1000 540 L1080 440 M920 440 L1000 340 M1000 340 L1080 240"/>
+
+    <!-- ladder -->
+    <path d="M1010 740 L1040 540 M1040 740 L1070 540"/>
+    <path d="M1014 715 h30 M1018 690 h30 M1022 665 h30 M1025 640 h30 M1029 615 h30 M1033 590 h30 M1037 565 h30"/>
+
+    <!-- toolbox and bucket on the deck -->
+    <path d="M940 640 v-24 h44 v24 M952 616 v-8 h20 v8"/>
+    <path d="M940 740 l6 -36 h28 l6 36 z M946 704 q14 -16 28 0"/>
+
+    <!-- dimension lines -->
+    <path opacity=".7" d="M120 180 V740 M110 180 h20 M110 360 h20 M110 550 h20 M110 740 h20"/>
+    <path opacity=".7" d="M220 790 H900 M220 780 v20 M900 780 v20 M560 784 v12"/>
+    <circle cx="120" cy="270" r="10" opacity=".7"/>
+    <circle cx="120" cy="455" r="10" opacity=".7"/>
+    <circle cx="120" cy="645" r="10" opacity=".7"/>
+
+    <!-- tree -->
+    <path d="M140 740 V640"/>
+    <path d="M140 650 q-60 -10 -50 -60 q-10 -50 40 -60 q30 -40 70 0 q50 10 40 60 q10 50 -50 60 z"/>
+  </g>
+</svg>

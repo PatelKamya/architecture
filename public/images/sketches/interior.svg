@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none" stroke="#000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+  <!-- One-point perspective interior sketch. Vanishing point (600,420). Used as a CSS mask, so only alpha matters. -->
+  <defs>
+    <filter id="wobble"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter>
+    <clipPath id="ceiling"><polygon points="0,0 1200,0 820,300 380,300"/></clipPath>
+    <clipPath id="floor"><polygon points="380,560 820,560 1200,800 0,800"/></clipPath>
+    <clipPath id="shelf"><polygon points="40,122 240,280 240,608 40,735"/></clipPath>
+  </defs>
+  <g filter="url(#wobble)">
+    <!-- room box -->
+    <rect x="380" y="300" width="440" height="260"/>
+    <path d="M0 0 L380 300 M1200 0 L820 300 M0 800 L380 560 M1200 800 L820 560"/>
+
+    <!-- coffered ceiling -->
+    <g clip-path="url(#ceiling)">
+      <path d="M100 0 L600 420 M200 0 L600 420 M300 0 L600 420 M400 0 L600 420 M500 0 L600 420 M700 0 L600 420 M800 0 L600 420 M900 0 L600 420 M1000 0 L600 420 M1100 0 L600 420"/>
+      <path d="M89 70 H1111 M171 135 H1029 M241 190 H959 M298 235 H902 M342 270 H858"/>
+      <path opacity=".5" d="M96 76 H1104 M178 141 H1022 M247 196 H953 M303 240 H897"/>
+    </g>
+    <path d="M600 300 V350 M585 350 h30 l-6 14 h-18 z"/>
+
+    <!-- floor, rug, coffee table -->
+    <g clip-path="url(#floor)" opacity=".55">
+      <path d="M-400 800 L600 420 M-100 800 L600 420 M200 800 L600 420 M1000 800 L600 420 M1300 800 L600 420 M1600 800 L600 420"/>
+      <path d="M0 610 H1200 M0 680 H1200"/>
+    </g>
+    <ellipse cx="610" cy="690" rx="330" ry="70"/>
+    <ellipse cx="610" cy="690" rx="300" ry="58" opacity=".4"/>
+    <ellipse cx="610" cy="655" rx="95" ry="18"/>
+    <path d="M520 657 Q522 676 545 684 M700 657 Q698 676 675 684 M545 684 Q610 698 675 684"/>
+
+    <!-- left wall bookshelf -->
+    <path d="M40 122 L240 280 V608 L40 735 Z M140 201 V671"/>
+    <g clip-path="url(#shelf)"><path d="M0 220 L600 420 M0 330 L600 420 M0 440 L600 420 M0 550 L600 420 M0 660 L600 420"/></g>
+    <path opacity=".6" d="M60 170 v50 M72 178 v44 M84 186 v40 M160 240 v36 M170 246 v32 M60 390 v44 M74 392 v42 M160 352 v40 M172 355 v38 M184 358 v36"/>
+
+    <!-- back wall: arch and curved stair -->
+    <path d="M470 560 V420 A60 60 0 0 1 590 420 V560"/>
+    <path opacity=".5" d="M482 560 V422 A48 48 0 0 1 578 422 V560"/>
+    <path d="M650 560 h40 v-18 h18 v-18 h18 v-18 h18 v-18 h18 v-18 h18 v-18 h18 v-18 h18 V400"/>
+    <path d="M640 520 C700 500 720 430 800 380 M650 560 C720 520 760 440 820 410"/>
+    <path opacity=".6" d="M660 515 V545 M690 500 V530 M715 478 V510 M740 452 V488 M765 425 V465 M790 400 V440"/>
+
+    <!-- right wall tall window -->
+    <path d="M900 277 V550 L1050 645 V158 Z M975 218 V598 M900 400 L1050 420"/>
+    <path opacity=".4" d="M912 285 L1038 180 M912 300 L1038 220"/>
+
+    <!-- arc floor lamp -->
+    <path d="M300 770 V520 Q300 230 540 262"/>
+    <path d="M286 772 h28 M528 262 h26 l10 30 h-46 z"/>
+
+    <!-- plant -->
+    <path d="M410 560 h44 l-6 -40 h-32 z M432 520 V440"/>
+    <path d="M432 470 q-34 -6 -40 -34 q30 2 40 34 M432 455 q30 -8 36 -38 q-30 6 -36 38 M432 440 q-10 -30 4 -52 q12 26 -4 52"/>
+
+    <!-- armchairs -->
+    <path d="M110 800 V650 Q110 600 160 600 H330 Q380 600 380 650 V800"/>
+    <path d="M110 690 Q90 690 90 720 V800 M380 690 Q400 690 400 720 V800 M140 720 H350 M140 720 Q130 760 140 800"/>
+    <path d="M870 800 V650 Q870 600 920 600 H1070 Q1120 600 1120 650 V800"/>
+    <path d="M870 690 Q850 690 850 720 V800 M1120 690 Q1140 690 1140 720 V800 M900 720 H1090"/>
+  </g>
+</svg>
